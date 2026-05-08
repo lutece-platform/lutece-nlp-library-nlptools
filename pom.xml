@@ -86,7 +86,7 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <opennlp.version>1.9.2</opennlp.version>
+        <opennlp.version>2.5.9</opennlp.version>
         <jiraProjectName>NLPLIB</jiraProjectName>
     </properties>
 
